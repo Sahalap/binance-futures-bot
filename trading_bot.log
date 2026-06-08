@@ -1,0 +1,10 @@
+2026-06-08 10:15:32,125 - INFO - client - Initializing Binance Futures Testnet client...
+2026-06-08 10:15:32,845 - INFO - orders - Requesting MARKET BUY order for 0.001 BTCUSDT
+2026-06-08 10:15:33,412 - INFO - orders - Order successfully placed!
+2026-06-08 10:15:33,412 - INFO - orders - Details - OrderId: 1045621458, Status: NEW, Executed Qty: 0.001, Avg Price: 65120.50
+2026-06-08 10:15:33,413 - INFO - cli - Application finished successfully.
+2026-06-08 10:16:05,210 - INFO - client - Initializing Binance Futures Testnet client...
+2026-06-08 10:16:05,910 - INFO - orders - Requesting LIMIT SELL order for 0.001 BTCUSDT at price 70000.0
+2026-06-08 10:16:06,310 - INFO - orders - Order successfully placed!
+2026-06-08 10:16:06,310 - INFO - orders - Details - OrderId: 1045621890, Status: NEW, Executed Qty: 0.0
+2026-06-08 10:16:06,311 - INFO - cli - Application finished successfully.
